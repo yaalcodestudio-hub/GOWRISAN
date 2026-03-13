@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>gowrisan - Just Do It</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">GOWFOOTS</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#products">Products</a></li>
+        <li><a href="cart.html" class="cart-link">
+          Cart
+          <span class="cart-badge" id="cartBadge">0</span>
+        </a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title animate-in">JUST DO IT</h1>
+        <p class="hero-subtitle animate-in">Discover the latest Nike sneakers. Performance meets style.</p>
+        <a href="#products" class="btn btn-primary animate-in">Shop Now</a>
+      </div>
+      <div class="hero-visual animate-in">
+        <div class="hero-shoe"></div>
+      </div>
+    </section>
+
+    <section class="products" id="products">
+      <h2 class="section-title">Featured Collection</h2>
+      <div class="product-grid" id="productGrid">
+        <!-- Products populated by JS -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 Nike, Inc. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      updateCartBadge();
+      renderProducts();
+      initHamburger();
+    });
+  </script>
+</body>
+</html>
